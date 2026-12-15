@@ -88,6 +88,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .gal.txt b{color:var(--gold2)}.gal.txt span{color:#d8e1ea}
 .gal em{font-style:normal}
 .grp{font-size:20px;color:var(--navy);margin:34px 0 14px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
+.step{display:flex;gap:18px;background:#fff;border:1px solid var(--line);padding:24px}
+.step .n{flex:0 0 46px;height:46px;border-radius:50%;background:var(--gold);color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.step h3{color:var(--navy);font-size:17px;margin-bottom:6px}
+.step p{font-size:14px;color:#3b4855;margin-bottom:8px}
+.step .out{background:var(--light);padding:8px 10px;border-left:3px solid var(--blue);margin:0}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;background:var(--navy);padding:26px;border-radius:3px}
+.why b{display:block;color:var(--gold2);font-size:17px;margin-bottom:4px}.why span{color:#d8e1ea;font-size:14px}
+@media(max-width:860px){.steps,.why{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -165,13 +174,33 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
 <section id="approach"><div class="wrap">
 <h2>How we work</h2>
-<p class="lead">Largely remote, with yard, FAT and site presence where the job needs it. Engagements are business-to-business, scoped per project or per hour.</p>
-<div class="grid">
-<div class="card"><h3>1. Scope</h3><p>A short call to define the question, the documents and the decision you need. A written scope and timeline follow.</p></div>
-<div class="card"><h3>2. Review and inspect</h3><p>Documents reviewed against the governing standards; yard or site attendance where measurement or witnessing is required.</p></div>
-<div class="card"><h3>3. Sign-off</h3><p>Clear findings, accept / reject / deviate recommendations, and close-out that holds up in an audit or a dispute.</p></div>
+<p class="lead">Independent of contractors, paint suppliers and applicators: we have no product to sell, so our only job is to make the coating, PFP and insulation last the design life. Largely remote, with yard, FAT and site presence where the job needs it.</p>
+
+<div class="steps">
+<div class="step"><div class="n">1</div><div><h3>Scope and kick-off</h3><p>A short call to define the question, the governing standards and the decision you need. Within days you have a written scope, deliverable list and timeline.</p><p class="out"><b>You get:</b> scope note, document list, schedule, single point of contact.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>Specification and document review</h3><p>Coating specifications, corrosivity mapping, cathodic protection design, PFP and insulation systems, procedures and ITPs, reviewed line by line against NORSOK M-501, ISO 12944, DNV-RP-B401, NS 476 and the project requirements.</p><p class="out"><b>You get:</b> comment response sheets, accept / reject / deviate recommendations, technical query responses.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>Pre-qualification and site tests</h3><p>Applicator and procedure qualification before production starts: test panels, pull-off and DFT, NORSOK site tests, inspector and operator competence checks.</p><p class="out"><b>You get:</b> qualification records, approved procedures, a crew that is tested before it touches the steel.</p></div></div>
+<div class="step"><div class="n">4</div><div><h3>Inspection and witnessing</h3><p>FROSIO Level III inspection at yard, FAT and site: climate, surface preparation, profile, salts, film build, adhesion, PFP thickness and insulation details, witnessed and recorded.</p><p class="out"><b>You get:</b> inspection reports with measurements and photos, hold-point sign-off, trend reporting.</p></div></div>
+<div class="step"><div class="n">5</div><div><h3>Non-conformance and technical queries</h3><p>When something deviates, we find the root cause, judge the risk over the design life and give a repair or acceptance that holds: back-stepping, TSA/TSZ deviations, damaged PFP, CUI findings.</p><p class="out"><b>You get:</b> NCR evaluation, repair procedure, documented decision basis.</p></div></div>
+<div class="step"><div class="n">6</div><div><h3>Close-out and sign-off</h3><p>Final dossier review, punch close-out and long-term preservation requirements, so the documentation holds up in an audit, a warranty claim or a dispute.</p><p class="out"><b>You get:</b> signed-off dossier, preservation plan, lessons learned for the next project.</p></div></div>
 </div>
-<p style="margin-top:28px;color:var(--grey)">Working languages: English, Norwegian, Danish, Swedish and German.</p>
+
+<h3 class="grp" style="margin-top:46px">Ways to engage us</h3>
+<div class="grid">
+<div class="card"><h3>Named technical authority</h3><p>One accountable authority for corrosion protection across a project or a portfolio, from concept to handover. Currently running for five North Sea HVDC converter platforms.</p></div>
+<div class="card"><h3>Review packages</h3><p>Defined document sets — specifications, procedures, ITPs, CP design — reviewed to an agreed turnaround with comment response sheets.</p></div>
+<div class="card"><h3>Inspection call-off</h3><p>FROSIO Level III inspection on demand at yards, FAT and sites in Europe, the Middle East and beyond.</p></div>
+<div class="card"><h3>Failure investigation and expert opinion</h3><p>Independent root-cause investigation of coating, insulation and PFP failures, and technical opinion in claims and disputes.</p></div>
+<div class="card"><h3>Training and competence</h3><p>NORSOK site-test training, trade-certificate courses, FROSIO exam preparation and inspector coaching. 600+ trained so far.</p></div>
+<div class="card"><h3>Life extension and preservation</h3><p>Fabric maintenance strategy, CUI programmes and preservation of idle assets, planned to run during live production.</p></div>
+</div>
+
+<div class="why">
+<div><b>Independent</b><span>No paint, product or applicator to sell.</span></div>
+<div><b>Certified</b><span>FROSIO Level III in corrosion protection and insulation.</span></div>
+<div><b>Proven</b><span>Since 1992, from the North Sea to the Caspian.</span></div>
+<div><b>Multilingual</b><span>English, Norwegian, Danish, Swedish and German.</span></div>
+</div>
 </div></section>
 
 <section id="contact" class="contact"><div class="wrap">
