@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | RILUM Engineering</title>
+<meta name="description" content="RILUM Engineering: corrosion protection, passive fire protection, insulation / CUI and QA/QC for offshore, energy and industrial assets. Technical authority, specification review, inspection and forensic investigation.">
+<link rel="icon" href="logo.png">
+<style>
+:root{--navy:#14263d;--blue:#1F4E79;--gold:#b8894f;--gold2:#e4bd84;--grey:#5f6b76;--light:#f4f6f8;--line:#dde3e9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:#1d2833;line-height:1.6;background:#fff}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header img{height:58px}
+nav a{margin-left:22px;text-decoration:none;color:var(--navy);font-size:15px;font-weight:600}
+nav a.cta{background:#25D366;color:#fff;padding:9px 16px;border-radius:4px}
+.hero{background:linear-gradient(rgba(20,38,61,.86),rgba(20,38,61,.86)),url(inspection_blasted-surface-profile.jpg) center/cover;color:#fff;padding:96px 0 88px}
+.hero h1{font-size:44px;line-height:1.15;max-width:820px;margin-bottom:20px}
+.hero h1 span{color:var(--gold2)}
+.hero p{font-size:19px;max-width:740px;color:#d8e1ea;margin-bottom:32px}
+.btn{display:inline-block;padding:13px 24px;border-radius:4px;text-decoration:none;font-weight:700;margin-right:12px;margin-bottom:10px}
+.btn.wa{background:#25D366;color:#fff}.btn.ol{border:2px solid var(--gold2);color:#fff}
+section{padding:76px 0}
+section.alt{background:var(--light)}
+h2{font-size:30px;color:var(--navy);margin-bottom:10px}
+h2:after{content:"";display:block;width:64px;height:3px;background:var(--gold);margin-top:12px}
+.lead{font-size:18px;color:var(--grey);max-width:780px;margin:18px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);padding:26px;border-radius:3px}
+.card h3{color:var(--navy);font-size:18px;margin-bottom:10px}
+.card p{font-size:15px;color:#3b4855}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.split img{width:100%;height:420px;object-fit:cover;border-radius:3px}
+ul.ticks{list-style:none}
+ul.ticks li{padding:8px 0 8px 28px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:10px}
+.stat{text-align:center;padding:26px 12px;background:#fff;border:1px solid var(--line)}
+.stat b{display:block;font-size:34px;color:var(--blue)}
+.stat span{font-size:14px;color:var(--grey)}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.photos img{width:100%;height:220px;object-fit:cover;border-radius:3px}
+.tags{margin-top:24px}
+.tags span{display:inline-block;border:1px solid var(--line);background:#fff;padding:6px 12px;margin:0 8px 8px 0;font-size:14px;border-radius:3px}
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .grid{grid-template-columns:repeat(4,1fr)}
+.contact .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-top:3px solid var(--gold)}
+.contact .card h3{color:var(--gold2)}.contact .card p,.contact .card a{color:#fff;font-size:16px}
+footer{background:#0d1a2a;color:#8fa0b2;font-size:13px;padding:22px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:860px){.grid,.contact .grid,.split,.stats,.photos{grid-template-columns:1fr}.hero h1{font-size:32px}nav a:not(.cta){display:none}.photos img{height:200px}}
+
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.res{background:#fff;border:1px solid var(--line);padding:24px;border-left:4px solid var(--gold)}
+.res b{display:block;font-size:30px;color:var(--blue);line-height:1.1;margin-bottom:6px}
+.res h3{font-size:15px;color:var(--navy);margin-bottom:6px}
+.res p{font-size:14px;color:#3b4855}
+.assets{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.assets span{background:var(--navy);color:#fff;padding:9px 14px;border-radius:3px;font-size:14px;font-weight:600}
+.assets span.alt{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.innov{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.inn{display:flex;gap:18px;background:#fff;border:1px solid var(--line);padding:24px}
+.inn .ic{flex:0 0 54px;height:54px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+.inn h3{color:var(--navy);font-size:17px;margin-bottom:6px}
+.inn p{font-size:14px;color:#3b4855}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.quote{background:var(--navy);color:#fff;padding:30px;border-radius:3px}
+.quote p{font-size:18px;line-height:1.5;font-style:italic;margin-bottom:14px}
+.quote span{color:var(--gold2);font-size:14px}
+.btn.li{background:#0A66C2;color:#fff}
+@media(max-width:860px){.results,.innov,.quotes{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:10px 0 18px}
+.gal{margin:0;background:#fff;border:1px solid var(--line);overflow:hidden}
+.gal img{width:100%;height:220px;object-fit:cover;display:block}
+.gal figcaption{padding:14px 16px}
+.gal b{display:block;color:var(--navy);font-size:17px}
+.gal span{display:block;font-size:14px;color:#3b4855;margin:4px 0 8px}
+.gal small{font-size:11px;color:#8a96a2}.gal small a{color:#8a96a2}
+.ops{font-size:13px;color:var(--grey);margin:6px 0 22px}
+@media(max-width:860px){.gallery{grid-template-columns:1fr}}
+.btn.more{background:var(--navy);color:#fff;margin-top:6px}
+.gal.txt{display:flex;align-items:flex-end;background:var(--navy)}
+.gal.txt b{color:var(--gold2)}.gal.txt span{color:#d8e1ea}
+.gal em{font-style:normal}
+.grp{font-size:20px;color:var(--navy);margin:34px 0 14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="index.html#"><img src="logo-wide.png" alt="RILUM Engineering"></a>
+<nav><a href="index.html#services">Services</a><a href="index.html#results">Results</a><a href="projects.html">Projects</a><a href="index.html#innovation">Innovation</a><a href="index.html#approach">How we work</a><a href="index.html#contact">Contact</a><a class="cta" href="https://wa.me/41763752443">WhatsApp</a></nav>
+</div></header>
+<div class="hero" style="padding:70px 0 60px"><div class="wrap">
+<h1>Projects</h1>
+<p>Offshore, subsea, offshore wind and onshore assets where the RILUM team has delivered corrosion protection, passive fire protection, insulation and quality work since 1992.</p>
+<a class="btn wa" href="https://wa.me/41763752443">Talk to us on WhatsApp</a>
+</div></div>
+<section><div class="wrap">
+<h3 class="grp">Norwegian continental shelf</h3><div class="gallery"><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Johan_Sverdrup_ULQ.jpg" alt="Johan Sverdrup" loading="lazy"><figcaption><b>Johan Sverdrup</b><span>Complete PFP engineering and execution, Phase I (3 bridges, 2 flares); PFP engineering lead, Phase II</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Johan_Sverdrup_ULQ.jpg">Znuddel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Statfjord_A.JPG/960px-Statfjord_A.JPG" alt="Statfjord B &amp; C" loading="lazy"><figcaption><b>Statfjord B &amp; C</b><span>Life extension during live production: 225 personnel, 8 disciplines, Global HSE Award</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Statfjord_A.JPG">Marcusroos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Troll_A%2C_Nordsj%C3%B8en_%2828530306416%29.jpg/960px-Troll_A%2C_Nordsj%C3%B8en_%2828530306416%29.jpg" alt="Troll A" loading="lazy"><figcaption><b>Troll A</b><span>QA management (est. NOK 5M saved) and PFP scope recovery (approx. €5.6M avoided)</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Troll_A%2C_Nordsj%C3%B8en_%2828530306416%29.jpg">Norsk olje og gass</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Goliat_FPSO.jpg/960px-Goliat_FPSO.jpg" alt="Goliat FPSO" loading="lazy"><figcaption><b>Goliat FPSO</b><span>Fire-protective firebox delivered 15 days early</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Goliat_FPSO.jpg">T3n60</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ekofisk_complex.jpg/960px-Ekofisk_complex.jpg" alt="Ekofisk" loading="lazy"><figcaption><b>Ekofisk</b><span>Cathodic protection and PFP engineering, Ekofisk 2/4M</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Ekofisk_complex.jpg">BoH</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Oseberg_feltsenter%2C_Nordsj%C3%B8en_%2828529642296%29.jpg/960px-Oseberg_feltsenter%2C_Nordsj%C3%B8en_%2828529642296%29.jpg" alt="Oseberg" loading="lazy"><figcaption><b>Oseberg</b><span>QC protocols for the Oseberg mud extension; Oseberg A surface protection</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Oseberg_feltsenter%2C_Nordsj%C3%B8en_%2828529642296%29.jpg">Norsk olje og gass</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Kristin%2C_Norskehavet_%2828483842551%29.jpg/960px-Kristin%2C_Norskehavet_%2828483842551%29.jpg" alt="Kristin" loading="lazy"><figcaption><b>Kristin</b><span>Quality management, Kristin semi-submersible</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Kristin%2C_Norskehavet_%2828483842551%29.jpg">Norsk olje og gass</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Njord_A_platform.jpg/960px-Njord_A_platform.jpg" alt="Njord" loading="lazy"><figcaption><b>Njord</b><span>FEED lead, Njord floating production</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Njord_A_platform.jpg">tom jervis</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Gullfaks_Alpha.jpg/960px-Gullfaks_Alpha.jpg" alt="Gullfaks A &amp; C" loading="lazy"><figcaption><b>Gullfaks A &amp; C</b><span>Surface treatment and insulation, technical specialist</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Gullfaks_Alpha.jpg">JanChr</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Sleipner_oil_field.jpg/960px-Sleipner_oil_field.jpg" alt="Sleipner" loading="lazy"><figcaption><b>Sleipner</b><span>Hook-up, Sleipner T</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Sleipner_oil_field.jpg">Bair175</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ula_Platform.jpg/960px-Ula_Platform.jpg" alt="Ula" loading="lazy"><figcaption><b>Ula</b><span>Offshore supervision: insulation, scaffolding and surface treatment</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Ula_Platform.jpg">tom jervis</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Jotun_ut_av_dokk.jpg/960px-Jotun_ut_av_dokk.jpg" alt="Jotun FPSO" loading="lazy"><figcaption><b>Jotun FPSO</b><span>Surface treatment and insulation, Jotun B FPSO</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Jotun_ut_av_dokk.jpg">Znuddel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure class="gal txt"><figcaption><b>Kvitebjørn · Grane</b><span>Surface treatment and hook-up work, technical specialist</span></figcaption></figure></div><h3 class="grp">Subsea</h3><div class="gallery"><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Subsea_template_%26_docking_pile_guide_%283467346422%29.jpg/960px-Subsea_template_%26_docking_pile_guide_%283467346422%29.jpg" alt="Fram · Vilje · Tune subsea structures" loading="lazy"><figcaption><b>Fram · Vilje · Tune subsea structures</b><span>QC protocols that caught 98% of issues at the yard, before deployment</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:Subsea_template_%26_docking_pile_guide_%283467346422%29.jpg">Vodka Hanoi</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></small></figcaption></figure><figure class="gal txt"><figcaption><b>Oseberg mud extension</b><span>QC protocols and inspection for subsea and topside scopes</span></figcaption></figure></div><h3 class="grp">Caspian</h3><div class="gallery"><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Kashagan_Oil_Field%2C_Kazakhstan_by_Planet_Labs.jpg/960px-Kashagan_Oil_Field%2C_Kazakhstan_by_Planet_Labs.jpg" alt="Kashagan" loading="lazy"><figcaption><b>Kashagan</b><span>QA/QC and mechanical completion management, barges 5, 6 and 19 (satellite image)</span><small>Photo: <a href="https://commons.wikimedia.org/wiki/File:Kashagan_Oil_Field%2C_Kazakhstan_by_Planet_Labs.jpg">Planet Labs, Inc.</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure></div><h3 class="grp">Offshore wind</h3><div class="gallery"><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/HelWin_beta_platform_2015.jpg/960px-HelWin_beta_platform_2015.jpg" alt="HVDC converter platforms" loading="lazy"><figcaption><b>HVDC converter platforms</b><span>Corrosion protection technical authority on five North Sea converter-platform projects; 43-year design life, CX environment</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:HelWin_beta_platform_2015.jpg">Ossi Fan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure></div><h3 class="grp">Onshore, industrial and infrastructure</h3><div class="gallery"><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Refinaria_de_Sines_-_Portugal_%2853296814246%29.jpg/960px-Refinaria_de_Sines_-_Portugal_%2853296814246%29.jpg" alt="Refinery, Portugal" loading="lazy"><figcaption><b>Refinery, Portugal</b><span>Passive fire protection of cable systems</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:Refinaria_de_Sines_-_Portugal_%2853296814246%29.jpg">Vitor Oliveira</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Burgan_oil_field_pipeline.jpg/960px-Burgan_oil_field_pipeline.jpg" alt="Crude pipeline, Kuwait" loading="lazy"><figcaption><b>Crude pipeline, Kuwait</b><span>Corrosion protection and PFP scope, global discipline programme</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:Burgan_oil_field_pipeline.jpg">Javier Blas</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Orgullo_Petrolero_Pemex_BAP_Navantia_Ferrol.jpg/960px-Orgullo_Petrolero_Pemex_BAP_Navantia_Ferrol.jpg" alt="Portico cranes, Spanish naval shipyard" loading="lazy"><figcaption><b>Portico cranes, Spanish naval shipyard</b><span>Corrosion protection, SSPC Structure Award 2020</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:Orgullo_Petrolero_Pemex_BAP_Navantia_Ferrol.jpg">Nemigo</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></small></figcaption></figure><figure class="gal"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/2018-10-22_%28848%29_Bridge_bearing_at_Donaubr%C3%BCcke_in_Krems_an_der_Donau%2C_Austria.jpg/960px-2018-10-22_%28848%29_Bridge_bearing_at_Donaubr%C3%BCcke_in_Krems_an_der_Donau%2C_Austria.jpg" alt="Bridge bearings and structural protection" loading="lazy"><figcaption><b>Bridge bearings and structural protection</b><span>Group quality management across 7 production sites and 19 countries, 512 certifications</span><small>Photo <em>(representative photo)</em>: <a href="https://commons.wikimedia.org/wiki/File:2018-10-22_%28848%29_Bridge_bearing_at_Donaubr%C3%BCcke_in_Krems_an_der_Donau%2C_Austria.jpg">GT1976</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></small></figcaption></figure><figure class="gal txt"><figcaption><b>LNG plant, Norway</b><span>CUI remediation during production stop, zero incidents</span></figcaption></figure><figure class="gal txt"><figcaption><b>Drilling assets</b><span>Preservation of NOK 1B+ in drilling assets, hot and cold stacking</span></figcaption></figure></div>
+<p class="ops" style="margin-top:28px">Assets operated by Equinor · ConocoPhillips · Vår Energi · Aker BP · NCOC, among others. Photos via Wikimedia Commons under the licences shown; representative photos illustrate the asset type and are marked. Photos identify the assets and do not imply endorsement.</p>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+<h2>Contact</h2>
+<p class="lead" style="color:#c8d4e0">The fastest route is WhatsApp. We answer the same day.</p>
+<div class="grid">
+<div class="card"><h3>WhatsApp</h3><p><a href="https://wa.me/41763752443">+41 76 375 24 43</a></p></div>
+<div class="card"><h3>Phone</h3><p>Georgia <a href="tel:+995591061108">+995 591 061 108</a><br>Norway <a href="tel:+4793494063">+47 934 94 063</a></p></div>
+<div class="card"><h3>Email</h3><p><a href="mailto:post@rilumengineering.com">post@rilumengineering.com</a></p></div>
+<div class="card"><h3>LinkedIn</h3><p><a class="btn li" style="margin:6px 0 0;text-decoration:none" href="https://www.linkedin.com/company/rilum" translate="no">Follow RILUM</a></p></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<span>© 2026 RILUM Engineering · Tbilisi, Georgia · Reg. no. 304807038</span>
+<span>www.rilumengineering.com</span>
+</div></footer>
+</body>
+</html>
